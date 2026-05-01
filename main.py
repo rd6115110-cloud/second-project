@@ -1,0 +1,7 @@
+print('Hello from repository!')
+print('Hello wrld!')
+print('Hello from main!')
+print('Второе изменение')
+print('Hello from main!')
+print('Второе изменение')
+print('Третья строка для проверки push')
